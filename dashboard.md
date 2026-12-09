@@ -1,6 +1,6 @@
 # Duka Electronics: Looker Studio Dashboard
 
-**Public link (anyone with the link can view):** PASTE_YOUR_LOOKER_STUDIO_LINK_HERE
+**Public link (anyone with the link can view):** https://datastudio.google.com/reporting/ffb6621f-7e9b-4ff8-ab9e-16aeaec35fbd
 
 ## Screenshots
 
